@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en" class="viewer">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slop Viewer: mdv, a file viewer for macOS that started with Markdown</title>
+<meta name="description" content="mdv draws Markdown natively, with math and Mermaid diagrams, and reads code, config, certificates and raw bytes too. For macOS.">
+<meta name="theme-color" content="#262a63">
+<meta property="og:title" content="Slop Viewer">
+<meta property="og:description" content="mdv: a native file viewer for macOS that started with Markdown.">
+<meta property="og:image" content="https://slopviewer.xyz/img/markdown.png">
+<meta property="og:url" content="https://slopviewer.xyz/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="fonts/JetBrainsMono-Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body id="top">
+
+<header class="menubar">
+  <a class="brand" href="#top"><img src="img/icon.png" alt="">Slop Viewer</a>
+  <a class="optional" href="#tour">Screenshots</a>
+  <a href="#download">Download</a>
+  <a href="https://slopcommander.xyz/">Slop Commander</a>
+</header>
+
+<main>
+
+<section class="frame active" aria-labelledby="name">
+  <span class="title">mdv</span>
+  <div class="hero">
+    <div>
+      <h1 id="name">Slop Viewer<small>mdv, for macOS 15 and later</small></h1>
+      <p class="lede">A file viewer that started with Markdown. It still draws Markdown best, natively and without a web view, and now reads code, config, certificates and raw bytes as well.</p>
+      <div class="actions">
+        <a class="button" href="https://github.com/iviv/slopviewer.xyz/releases/latest/download/mdv.zip">Download</a>
+        <span class="meta">0.1 · Apple silicon · 8.3 MB</span>
+      </div>
+      <p class="pair">Works best with <a href="#pair">Slop Commander</a>, the file manager that opens its files here.</p>
+    </div>
+    <img class="icon" src="img/icon.png" width="168" height="168" alt="The mdv icon: a page with M and a down arrow">
+  </div>
+</section>
+
+<figure class="shot lead-shot">
+  <img src="img/markdown.png" width="1600" height="1003" alt="mdv in the GitHub theme showing Harbour notes: a formula for the water level, a flowchart from station readings to a tide table, and a table of tidal constituents, with the folder's files in the sidebar.">
+  <figcaption class="caption">
+    <h3>Markdown, drawn natively</h3>
+    <p>GitHub-flavored Markdown without a web view: tables, task lists, code in color, math, and Mermaid diagrams that mdv lays out itself.</p>
+    <p>The sidebar holds the folder's files, the outline, the links and search. Links between files open in tabs, with Back and Forward.</p>
+    <p class="keys"><kbd>⌘P</kbd> files, headings, commands · <kbd>⌃⌘S</kbd> sidebar · <kbd>?</kbd> all keys</p>
+  </figcaption>
+</figure>
+
+<section class="frame" id="tour" aria-label="Screenshots">
+  <span class="title">Screenshots</span>
+  <div class="tour">
+
+    <figure>
+      <figcaption class="caption">
+        <h3>Code and config</h3>
+        <p>YAML, JSON, Go, Rust, Python, Terraform, SQL and many more, in color with an outline and folds. A Kubernetes file's documents are titled by kind and name.</p>
+        <p>Minified JSON or XML lays out again with Show Reformatted; the file itself isn't touched.</p>
+        <p class="keys"><kbd>⌥⇧⌘F</kbd> reformat · <kbd>⌥⌘←</kbd> <kbd>⌥⌘→</kbd> fold</p>
+      </figcaption>
+      <div class="shot"><img src="img/code.png" width="1600" height="1003" loading="lazy" alt="A Kubernetes YAML file in the Tokyo Night theme, with its outline in the sidebar: Deployment tide-api, Service tide-api and ConfigMap tide-api-stations."></div>
+    </figure>
+
+    <figure>
+      <figcaption class="caption">
+        <h3>Certificates and keys, explained</h3>
+        <p>Open a <code>.pem</code>, <code>.crt</code>, <code>.csr</code>, an SSH key or <code>authorized_keys</code>, and mdv says who it's for, who vouches for it, when it runs out and what it may do, each field in plain words.</p>
+        <p>A chain is drawn from its root, with whether your Mac trusts it and why not. Private keys show their size, never the secret.</p>
+        <p class="keys"><kbd>⌥⌘U</kbd> show the source</p>
+      </figcaption>
+      <div class="shot"><img src="img/certificates.png" width="1600" height="1003" loading="lazy" alt="A certificate chain in the Book theme: root, intermediate and server certificates drawn as three boxes, a note that the Mac doesn't trust the root, and the server certificate's details."></div>
+    </figure>
+
+    <figure>
+      <figcaption class="caption">
+        <h3>Anything else, as bytes</h3>
+        <p>A file that isn't text opens as a hex dump with its parts named: a PNG's chunks, a SQLite file's pages and tables.</p>
+        <p>Select bytes to read them as integers, floats or text, search for a pattern, or jump to an offset.</p>
+        <p class="keys"><kbd>⇧⌘B</kbd> show bytes · <kbd>/</kbd> search</p>
+      </figcaption>
+      <div class="shot"><img src="img/bytes.png" width="1600" height="1003" loading="lazy" alt="A PNG file's bytes in the Dracula theme, with its chunks in the sidebar: signature, IHDR with width and height, sRGB, eXIf, eleven IDAT chunks and IEND."></div>
+    </figure>
+
+  </div>
+</section>
+
+<section class="frame" id="features" aria-label="More">
+  <span class="title">More</span>
+  <table class="listing">
+    <thead><tr><th>Name</th><th>What it does</th><th>Key</th></tr></thead>
+    <tbody>
+      <tr><td>Themes</td><td>Sixteen, each in light and dark. Slop Commander can follow the one you pick.</td><td></td></tr>
+      <tr><td>Diagrams</td><td>Mermaid flowcharts, sequence, state, class, ER, Gantt, pie, mind maps and git graphs.</td><td></td></tr>
+      <tr><td>Tabs</td><td>Pinned tabs, two tabs side by side, and last time's tabs back on the next launch.</td><td><kbd>⌘T</kbd></td></tr>
+      <tr><td>mdv</td><td>The command: <code>mdv notes.md</code>, <code>mdv App.java:120</code>, <code>mdv notes.md#usage</code>, <code>mdv .</code>, or piped text, <code>kubectl get deploy x -o yaml | mdv</code>.</td><td></td></tr>
+      <tr><td>Quick Look</td><td>Space in Finder shows Markdown, code and JSON in your mdv theme, and other files as bytes.</td><td></td></tr>
+      <tr><td>Focus</td><td>Just the page, nothing around it.</td><td><kbd>⇧⌘F</kbd></td></tr>
+      <tr><td>Vim keys</td><td>If you want them: <code>j</code> <code>k</code>, <code>gg</code> <code>G</code>, <code>/</code> to search, <code>f</code> for link hints.</td><td></td></tr>
+      <tr><td>Code font</td><td>SF Mono, JetBrains Mono (it comes with mdv) or any monospaced font on your Mac.</td><td></td></tr>
+    </tbody>
+  </table>
+  <p class="limits">mdv only reads: it never changes the files it shows.</p>
+</section>
+
+<section class="frame dialog" id="download" aria-labelledby="download-title">
+  <span class="title">Download</span>
+  <div class="download-head">
+    <div>
+      <h2 id="download-title">mdv 0.1</h2>
+      <p class="meta">macOS 15 or later · Apple silicon · 8.3 MB zip</p>
+    </div>
+    <a class="button" href="https://github.com/iviv/slopviewer.xyz/releases/latest/download/mdv.zip">Download</a>
+  </div>
+  <ol>
+    <li>Unzip it and move <strong>mdv</strong> to Applications.</li>
+    <li>It's signed ad hoc, not notarized by Apple, so macOS stops the first launch. Clear the download flag:
+      <pre><code>xattr -dr com.apple.quarantine /Applications/mdv.app</code></pre>
+      or open it once, then choose Open Anyway in System Settings › Privacy &amp; Security.</li>
+    <li>For the <code>mdv</code> command, link it from a folder on your PATH:
+      <pre><code>ln -s /Applications/mdv.app/Contents/Helpers/mdv ~/.local/bin/mdv</code></pre></li>
+    <li>Finder's previews come from an extension inside the app. If Space doesn't show them, turn mdv on under Quick Look in System Settings › General › Login Items &amp; Extensions.</li>
+  </ol>
+  <p class="note">Every release: <a href="https://github.com/iviv/slopviewer.xyz/releases">github.com/iviv/slopviewer.xyz/releases</a></p>
+</section>
+
+<section class="frame" id="pair" aria-labelledby="sibling-title">
+  <span class="title">Works best with</span>
+  <div class="sibling">
+    <img src="img/commander-icon.png" width="96" height="96" alt="The Slop Commander icon: two panels of file names">
+    <div>
+      <h2 id="sibling-title">Slop Commander</h2>
+      <p>A two-panel file manager in the spirit of Norton Commander and FAR, made alongside mdv. Browse there, read here:</p>
+      <ul>
+        <li>Its quick view and F3 preview draw your Markdown with mdv's Quick Look extension, math and diagrams included.</li>
+        <li><kbd>⌥F3</kbd> or Open with mdv sends the file under the cursor to mdv, or a folder to mdv's files sidebar.</li>
+        <li>Its panels wear your mdv theme and change when you change it here, so a file looks the same in both.</li>
+        <li><code>sloc</code> opens a folder there, <code>mdv</code> opens a file here.</li>
+      </ul>
+      <p><a href="https://slopcommander.xyz/">slopcommander.xyz</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Slop Viewer is mdv · Swift 6, no web view · the screenshots show made-up files
+</footer>
+
+</main>
+
+<nav class="keybar" aria-label="Sections">
+  <a href="#top"><span class="n">1</span><span class="l">Top</span></a>
+  <a href="#tour"><span class="n">2</span><span class="l">Shots</span></a>
+  <a href="#features"><span class="n">3</span><span class="l">More</span></a>
+  <a href="#download"><span class="n">4</span><span class="l">Download</span></a>
+  <a href="https://slopcommander.xyz/"><span class="n">5</span><span class="l">Commander</span></a>
+  <span class="cell" aria-hidden="true"><span class="n">6</span></span>
+  <span class="cell" aria-hidden="true"><span class="n">7</span></span>
+  <span class="cell" aria-hidden="true"><span class="n">8</span></span>
+  <span class="cell" aria-hidden="true"><span class="n">9</span></span>
+  <a href="https://github.com/iviv/slopviewer.xyz/releases"><span class="n">10</span><span class="l">Releases</span></a>
+</nav>
+
+</body>
+</html>
