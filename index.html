@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Slop Viewer: mdv, a file viewer for macOS that started with Markdown</title>
-<meta name="description" content="mdv draws Markdown natively, with math and Mermaid diagrams, and reads code, config, certificates and raw bytes too. For macOS.">
+<meta name="description" content="mdv draws Markdown natively, with math and Mermaid diagrams, and reads code, config, certificates and raw bytes too. For macOS, with Slopbook for Markdown notes on iPad and iPhone.">
 <meta name="theme-color" content="#262a63">
 <meta property="og:title" content="Slop Viewer">
 <meta property="og:description" content="mdv: a native file viewer for macOS that started with Markdown.">
@@ -14,6 +14,7 @@
 <link rel="icon" href="favicon.png">
 <link rel="preload" href="fonts/JetBrainsMono-Bold.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="slopbook.css?v=1">
 </head>
 <body id="top">
 
@@ -21,6 +22,7 @@
   <a class="brand" href="#top"><img src="img/icon.png" alt="">Slop Viewer</a>
   <a class="optional" href="#tour">Screenshots</a>
   <a href="#download">Download</a>
+  <a class="optional" href="#slopbook">iPad and iPhone</a>
   <a href="https://slopcommander.xyz/">Slop Commander</a>
 </header>
 
@@ -36,6 +38,7 @@
         <a class="button" href="https://github.com/iviv/slopviewer.xyz/releases/latest/download/mdv.zip">Download</a>
         <span class="meta">0.2 · Apple silicon · 8.4 MB</span>
       </div>
+      <p class="pair"><strong>New:</strong> <a href="#slopbook">Slopbook</a>, an app for Markdown notes on iPad and iPhone.</p>
       <p class="pair">Works best with <a href="#pair">Slop Commander</a>, the file manager that opens its files here.</p>
     </div>
     <img class="icon" src="img/icon.png" width="168" height="168" alt="The mdv icon: a page with M and a down arrow">
@@ -128,6 +131,53 @@
   <p class="note">Every release: <a href="https://github.com/iviv/slopviewer.xyz/releases">github.com/iviv/slopviewer.xyz/releases</a></p>
 </section>
 
+<section class="frame slopbook" id="slopbook" aria-labelledby="slopbook-title">
+  <span class="title">iPad and iPhone</span>
+  <div class="sibling">
+    <img src="img/slopbook-icon.png" width="96" height="96" alt="The Slopbook icon">
+    <div>
+      <h2 id="slopbook-title">Slopbook</h2>
+      <p>A Markdown notes app for iPad and iPhone. mdv only reads, but here you can write too. Tables, code blocks and Mermaid diagrams are drawn on the page, and the diagrams look the same as in mdv.</p>
+      <p>Notes are plain <code>.md</code> files on the device. If you connect a GitHub repository, Slopbook keeps them in sync with it. When a note was changed in both places, you get both versions.</p>
+    </div>
+  </div>
+
+  <figure>
+    <div class="shot"><img src="img/slopbook-ipad.png" width="1600" height="1103" loading="lazy" alt="Slopbook on an iPad: the chapters of a k3s course in the sidebar, and chapter 6, Follow a packet between nodes, with a table of network settings and a drawing of two nodes."></div>
+    <figcaption class="caption">
+      <h3>A course on the iPad</h3>
+      <p>This is a k3s course, a folder with one file per chapter. Links between chapters open in the app, and at the end of each chapter there's a link to the next.</p>
+      <p>Every note opens where you stopped reading. The toolbar hides when you scroll down, so the text gets the whole screen.</p>
+    </figcaption>
+  </figure>
+
+  <div class="phones">
+    <figure>
+      <div class="shot"><img src="img/slopbook-list.png" width="804" height="1748" loading="lazy" alt="The list of notes on an iPhone: three bookmarks at the top, then the Docker, Kubernetes and Linux namespaces guides and the k3s course."></div>
+      <figcaption class="caption">
+        <h3>Bookmarks</h3>
+        <p>Mark a spot in a long guide and it's listed above your notes. Tap it to go back there.</p>
+      </figcaption>
+    </figure>
+    <figure>
+      <div class="shot"><img src="img/slopbook-search.png" width="804" height="1748" loading="lazy" alt="A search for flannel on an iPhone, with the Kubernetes guide and six chapters of the k3s course, each with the line that has the word."></div>
+      <figcaption class="caption">
+        <h3>Search</h3>
+        <p>It looks through the text of all your notes. Tap a result and the note opens at that line.</p>
+      </figcaption>
+    </figure>
+    <figure>
+      <div class="shot"><img src="img/slopbook-themes.png" width="804" height="1748" loading="lazy" alt="The Kubernetes guide's chapter on debugging in the dark Dracula theme, with the panel for the theme, text size, line width and line spacing."></div>
+      <figcaption class="caption">
+        <h3>Themes</h3>
+        <p>Five of mdv's themes, light and dark. You can also set the text size, line width and line spacing.</p>
+      </figcaption>
+    </figure>
+  </div>
+
+  <p class="limits">Slopbook is an alpha preview and isn't released yet. It runs on iOS 17 and iPadOS 17 or later.</p>
+</section>
+
 <section class="frame" id="pair" aria-labelledby="sibling-title">
   <span class="title">Works best with</span>
   <div class="sibling">
@@ -147,7 +197,7 @@
 </section>
 
 <footer>
-  Slop Viewer is mdv · by <a href="https://github.com/iviv">iviv</a> · Swift 6, no web view · the screenshots show made-up files
+  Slop Viewer is mdv · by <a href="https://github.com/iviv">iviv</a> · Swift 6, no web view · the files in mdv's screenshots are made up
 </footer>
 
 </main>
@@ -158,7 +208,7 @@
   <a href="#features"><span class="n">3</span><span class="l">More</span></a>
   <a href="#download"><span class="n">4</span><span class="l">Download</span></a>
   <a href="https://slopcommander.xyz/"><span class="n">5</span><span class="l">Commander</span></a>
-  <span class="cell" aria-hidden="true"><span class="n">6</span></span>
+  <a href="#slopbook"><span class="n">6</span><span class="l">Slopbook</span></a>
   <span class="cell" aria-hidden="true"><span class="n">7</span></span>
   <span class="cell" aria-hidden="true"><span class="n">8</span></span>
   <span class="cell" aria-hidden="true"><span class="n">9</span></span>

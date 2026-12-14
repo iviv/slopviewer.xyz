@@ -1,0 +1,19 @@
+/* The Slopbook section: only this site has it, so it stays out of the shared style.css. */
+.pair + .pair { margin-top: 6px; }
+
+.slopbook .sibling { margin-bottom: 44px; }
+.slopbook .sibling > img { border-radius: 22%; }
+.slopbook .shot + .caption { margin-top: 28px; }
+
+.phones { display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px; margin: 64px 0 0; }
+.phones .caption { grid-template-columns: 1fr; margin-top: 24px; }
+.phones .caption h3 { grid-row: auto; }
+.phones .shot img { border-radius: 12% / 5.5%; }
+
+.slopbook .limits { margin-top: 48px; }
+
+@media (max-width: 860px) {
+  .slopbook .sibling { grid-template-columns: 1fr; gap: 18px; }
+  .phones { grid-template-columns: 1fr; gap: 52px; }
+  .phones .shot img { max-width: 270px; margin: 0 auto; }
+}
