@@ -7,5 +7,6 @@ page's Download button points at the latest one.
 - `index.html`, `style.css`: the page. `style.css` is shared with slopcommander.xyz: keep the two copies the same.
 - `slopbook.css`: the section on Slopbook, the notes app for iPad and iPhone. Only this site has it.
 - `img/`: screenshots, taken by the app's own scripted runs on made-up files, and the icons. The
-  `slopbook-*.png` ones are from the iOS Simulator, with the k3s course and the Kubernetes guide.
+  `slopbook-*.png` ones are from the iOS Simulator: the iPad's five with made-up harbour notes, the
+  iPhone's three with the k3s course and the Kubernetes guide.
 - `fonts/`: JetBrains Mono (SIL Open Font License, `fonts/JetBrainsMono-OFL.txt`).

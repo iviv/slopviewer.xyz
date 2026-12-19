@@ -14,7 +14,7 @@
 <link rel="icon" href="favicon.png">
 <link rel="preload" href="fonts/JetBrainsMono-Bold.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css?v=1">
-<link rel="stylesheet" href="slopbook.css?v=1">
+<link rel="stylesheet" href="slopbook.css?v=2">
 </head>
 <body id="top">
 
@@ -152,14 +152,55 @@
     </div>
   </div>
 
-  <figure>
-    <div class="shot"><img src="img/slopbook-ipad.png" width="1600" height="1103" loading="lazy" alt="Slopbook on an iPad: the chapters of a k3s course in the sidebar, and chapter 6, Follow a packet between nodes, with a table of network settings and a drawing of two nodes."></div>
-    <figcaption class="caption">
-      <h3>A course on the iPad</h3>
-      <p>This is a k3s course, a folder with one file per chapter. Links between chapters open in the app, and at the end of each chapter there's a link to the next.</p>
-      <p>Every note opens where you stopped reading. The toolbar hides when you scroll down, so the text gets the whole screen.</p>
-    </figcaption>
-  </figure>
+  <div class="ipads">
+    <figure>
+      <div class="shot"><img src="img/slopbook-ipad.png" width="1600" height="1103" loading="lazy" alt="Slopbook on an iPad: the list on the left with Library, Recent and Saved at its top and the chapters of a course, Reading the Tides. Beside it is chapter 3 of 7, From the gauge to the table, with a flowchart whose lines each have their own color, a tip, a table and Python code."></div>
+      <figcaption class="caption">
+        <h3>A course on the iPad</h3>
+        <p>A folder with one file per chapter reads as a course. The title says which chapter you're in, links between chapters open in the app, and at the end of each one there's a link to the next.</p>
+        <p>Pages are drawn as in mdv: diagrams with a color for each line if you want it, GitHub's alerts and footnotes, images, and code in color.</p>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <div class="shot"><img src="img/slopbook-recent.png" width="1600" height="1103" loading="lazy" alt="The Recent list in the dark Everforest theme: Continue Reading at the top with a thin bar for how much was read, then the notes opened today, yesterday and earlier, each with its folder and the heading it was left under. Beside it is a chapter with a Kubernetes file, a warning and a task list."></div>
+      <figcaption class="caption">
+        <h3>Back to where you were</h3>
+        <p>Every note opens where you stopped reading. Recent lists the ones you opened, each with the heading you left it under, and the latest is on top as Continue Reading.</p>
+        <p>The line across the top of the page shows how much of the note you've read.</p>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <div class="shot"><img src="img/slopbook-anything.png" width="1600" height="1103" loading="lazy" alt="Go to Anything over a note, with surge typed in: one note with the word in its name, six with it in their text, each with the line that has it, and two bookmarks."></div>
+      <figcaption class="caption">
+        <h3>One search for everything</h3>
+        <p>Go to Anything finds notes by a few letters of their names, headings, words in this note and the others, and bookmarks.</p>
+        <p>Type <code>&gt;</code> first for what can be done instead, such as <code>&gt;theme</code> or <code>&gt;rename</code>.</p>
+        <p class="keys"><kbd>⌘K</kbd> go to anything · <kbd>⌘F</kbd> find in the note</p>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <div class="shot"><img src="img/slopbook-panel.png" width="1600" height="1103" loading="lazy" alt="The note's panel under its title, in the light Book theme: the chapters before and after, the note's five headings with a bookmark beside one of them, and buttons for Unmark, Star, Share, Rename and Delete."></div>
+      <figcaption class="caption">
+        <h3>Everything about the note</h3>
+        <p>Tap the title for the chapters before and after this one and the note's headings, with your bookmarks beside them.</p>
+        <p>Bookmark, star, share, rename and delete are there too, so few buttons are left over the page.</p>
+        <p class="keys"><kbd>⇧⌘O</kbd> the note's panel · <kbd>⌘D</kbd> bookmark</p>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <div class="shot"><img src="img/slopbook-page.png" width="1600" height="1103" loading="lazy" alt="A note across the whole iPad with the list put away, in the dark Tokyo Night theme: a sequence diagram from Tidepool to the duty officer, the gate crew and the harbour office, an alert marked Important with a footnote, and a table."></div>
+      <figcaption class="caption">
+        <h3>Just the page</h3>
+        <p>Put the list away and the note gets the whole screen. Scroll down and the buttons go too, until you scroll back up.</p>
+        <p>With a keyboard, vim's keys move through the note: <code>j</code> <code>k</code>, <code>gg</code> <code>G</code>, and <code>/</code> to find.</p>
+        <p class="keys"><kbd>⌃⌘S</kbd> show or hide the list · <kbd>⌘/</kbd> all gestures and keys</p>
+      </figcaption>
+    </figure>
+  </div>
 
   <div class="phones">
     <figure>
@@ -180,7 +221,7 @@
       <div class="shot"><img src="img/slopbook-themes.png" width="804" height="1748" loading="lazy" alt="The Kubernetes guide's chapter on debugging in the dark Dracula theme, with the panel for the theme, text size, line width and line spacing."></div>
       <figcaption class="caption">
         <h3>Themes</h3>
-        <p>Five of mdv's themes, light and dark. You can also set the text size, line width and line spacing.</p>
+        <p>All sixteen of mdv's themes and four of its own, light and dark. You can also set the text size, line width and line spacing.</p>
       </figcaption>
     </figure>
   </div>
