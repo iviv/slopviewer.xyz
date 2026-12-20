@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Slop Viewer: mdv, a file viewer for macOS that started with Markdown</title>
-<meta name="description" content="mdv draws Markdown natively, with math and Mermaid diagrams, and reads code, config, certificates and raw bytes too. For macOS, with Slopbook for Markdown notes on iPad and iPhone.">
+<title>Slop Viewer: mdv, for reading and editing files on macOS, Markdown first</title>
+<meta name="description" content="mdv reads and edits files on macOS. It draws Markdown natively, with math and Mermaid diagrams, reads code, config, certificates and raw bytes, and edits any text file, with vim's keys if you want them and the page beside it as you type. With Slopbook for Markdown notes on iPad and iPhone.">
 <meta name="theme-color" content="#262a63">
 <meta property="og:title" content="Slop Viewer">
-<meta property="og:description" content="mdv: a native file viewer for macOS that started with Markdown.">
+<meta property="og:description" content="mdv: a native Mac app that reads files and edits them, Markdown first.">
 <meta property="og:image" content="https://slopviewer.xyz/img/markdown.png">
 <meta property="og:url" content="https://slopviewer.xyz/">
 <meta name="twitter:card" content="summary_large_image">
@@ -33,15 +33,16 @@
   <div class="hero">
     <div>
       <h1 id="name">Slop Viewer<small>mdv, for macOS 15 and later</small></h1>
-      <p class="lede">A file viewer that started with Markdown. It still draws Markdown best, natively and without a web view, and now reads code, config, certificates and raw bytes as well.</p>
+      <p class="lede">It started as a Markdown viewer, and now it edits too. Markdown is still drawn best, natively and without a web view, and code, config, certificates and raw bytes read well. Click Edit and the same file is text to change, with the page beside it as you type.</p>
       <div class="actions">
         <a class="button" href="https://github.com/iviv/slopviewer.xyz/releases/latest/download/mdv.zip">Download</a>
         <span class="meta">0.2 · Apple silicon · 8.4 MB</span>
       </div>
-      <p class="pair"><strong>New:</strong> <a href="#slopbook">Slopbook</a>, an app for Markdown notes on iPad and iPhone.</p>
+      <p class="pair"><strong>New in 0.3:</strong> <a href="#edit">editing</a>, with vim's keys if you want them.</p>
+      <p class="pair"><a href="#slopbook">Slopbook</a> has your Markdown notes on iPad and iPhone.</p>
       <p class="pair">Works best with <a href="#pair">Slop Commander</a>, the file manager that opens its files here.</p>
     </div>
-    <img class="icon" src="img/icon.png" width="168" height="168" alt="The mdv icon: a page on green with sv and a cursor">
+    <img class="icon" src="img/icon.png" width="168" height="168" alt="The mdv icon: a white sv and a cursor on emerald to teal">
   </div>
 </section>
 
@@ -50,14 +51,34 @@
   <figcaption class="caption">
     <h3>Markdown, drawn natively</h3>
     <p>GitHub-flavored Markdown without a web view: tables, task lists, code in color, math, and Mermaid diagrams that mdv lays out itself.</p>
-    <p>The sidebar holds the folder's files, with pinned folders and a path bar, the outline, the links and search. Links between files open in tabs, with Back and Forward. Above the page, one click switches between the page, the Markdown as written and what changed since the last commit.</p>
-    <p class="keys"><kbd>⌘P</kbd> files, headings, commands · <kbd>⌥⌘U</kbd> source · <kbd>⌃⌘S</kbd> sidebar · <kbd>?</kbd> all keys</p>
+    <p>The sidebar holds the folder's files, with pinned folders and a path bar, the outline, the links and search. Links between files open in tabs, with Back and Forward. Above the page, one click switches between the page, the Markdown as written, what changed since the last commit, and editing it.</p>
+    <p class="keys"><kbd>⌘P</kbd> files, headings, commands · <kbd>⌥⌘U</kbd> source · <kbd>⌥⌘E</kbd> edit · <kbd>?</kbd> all keys</p>
   </figcaption>
 </figure>
 
 <section class="frame" id="tour" aria-label="Screenshots">
   <span class="title">Screenshots</span>
   <div class="tour">
+
+    <figure id="edit">
+      <figcaption class="caption">
+        <h3>Edit, with the page beside</h3>
+        <p>Every file still opens to be read. Click Edit in the bar under the tabs and its text is there to change, at the line you were reading: a note's Markdown with its headings, links and code in color, or code and config in the colors they had. Edit again goes back to the page, at the line you're on.</p>
+        <p>Preview Beside draws the note next to its text as you stop typing. <kbd>⌘S</kbd> saves in the file's own encoding and line endings. Until then the lines you changed have a bar beside them, and nothing closes without asking.</p>
+        <p class="keys"><kbd>⌥⌘E</kbd> edit · <kbd>⌃⌘P</kbd> preview beside · <kbd>⌘S</kbd> save · <kbd>⌘N</kbd> new note</p>
+      </figcaption>
+      <div class="shot"><img src="img/edit.png" width="1600" height="1003" loading="lazy" alt="EDIT_ALT"></div>
+    </figure>
+
+    <figure>
+      <figcaption class="caption">
+        <h3>vim's keys, in the text too</h3>
+        <p>With Vim keys on, editing has vim's modes: Normal with a block caret, Insert to type and Visual to select, with motions, counts, text objects, <code>d</code> <code>c</code> <code>y</code> and <code>.</code> Yanks go to the clipboard, and <code>u</code> takes back one command at a time.</p>
+        <p><code>:w</code>, <code>:q</code> and a line's number work, and <code>:%s/old/new/g</code> shows what it will change before you press Return. With Vim keys off, it's a plain Mac editor, with Find and Replace.</p>
+        <p class="keys"><kbd>i</kbd> type · <kbd>esc</kbd> stop · <kbd>:</kbd> commands · <kbd>⌘,</kbd> General › Vim keys</p>
+      </figcaption>
+      <div class="shot"><img src="img/vim.png" width="1600" height="1003" loading="lazy" alt="VIM_ALT"></div>
+    </figure>
 
     <figure>
       <figcaption class="caption">
@@ -67,6 +88,16 @@
         <p class="keys"><kbd>⌘,</kbd> Appearance › Diagrams</p>
       </figcaption>
       <div class="shot"><img src="img/diagrams.png" width="1600" height="1003" loading="lazy" alt="A note about how a flood alert goes out, in the dark Everforest theme: a top-to-bottom flowchart at right angles from the pier's tide gauge, wave buoy and barometer through tidepool's checks to the harbour office's notice board, duty officer and flood siren, each line and its label in its own color."></div>
+    </figure>
+
+    <figure>
+      <figcaption class="caption">
+        <h3>Set like a book</h3>
+        <p>Layout: Book sets a page as print does: lines even on both sides, long words hyphenated, paragraphs indented, footnotes small under a short rule. A line holds 66 characters, as a book's does, or 55, 80 or 100.</p>
+        <p>Read in New York, Iowan Old Style, Charter or Palatino from your Mac, or in EB Garamond or Computer Modern, which come with mdv. Tables can be Book, Grid, Hairline or Minimal, every other row tinted if you like.</p>
+        <p class="keys">View › Layout › Book · View › Text Font · View › Tables</p>
+      </figcaption>
+      <div class="shot"><img src="img/book.png" width="1600" height="1003" loading="lazy" alt="BOOK_ALT"></div>
     </figure>
 
     <figure>
@@ -110,21 +141,23 @@
       <tr><td>Themes</td><td>Sixteen, each in light and dark. Slop Commander can follow the one you pick.</td><td></td></tr>
       <tr><td>Diagrams</td><td>Mermaid flowcharts, sequence, state, class, ER, Gantt, pie, mind maps and git graphs.</td><td></td></tr>
       <tr><td>Tabs</td><td>Pinned tabs, two tabs side by side, and last time's tabs back on the next launch.</td><td><kbd>⌘T</kbd></td></tr>
+      <tr><td>Saving</td><td>Closing a tab, quitting or opening another file in its place asks to save first. If another app changes the file meanwhile, Compare the two, Keep Mine or Reload.</td><td><kbd>⌘S</kbd></td></tr>
+      <tr><td>New files</td><td>A new note asks where to keep it when you first save. Save As, a double-click on the name in the bar to rename it, and Revert to Saved.</td><td><kbd>⌘N</kbd></td></tr>
       <tr><td>mdv</td><td>The command: <code>mdv notes.md</code>, <code>mdv App.java:120</code>, <code>mdv notes.md#usage</code>, <code>mdv .</code>, or piped text, <code>kubectl get deploy x -o yaml | mdv</code>.</td><td></td></tr>
       <tr><td>Quick Look</td><td>Space in Finder shows Markdown, code and JSON in your mdv theme, and other files as bytes.</td><td></td></tr>
       <tr><td>Focus</td><td>Just the page, nothing around it.</td><td><kbd>⇧⌘F</kbd></td></tr>
-      <tr><td>Vim keys</td><td>If you want them: <code>j</code> <code>k</code>, <code>gg</code> <code>G</code>, <code>/</code> to search, <code>f</code> for link hints.</td><td></td></tr>
-      <tr><td>Code font</td><td>SF Mono, JetBrains Mono (it comes with mdv) or any monospaced font on your Mac.</td><td></td></tr>
+      <tr><td>Vim keys</td><td>If you want them. On the page: <code>j</code> <code>k</code>, <code>gg</code> <code>G</code>, <code>/</code> to search, <code>f</code> for link hints. In the text: Normal, Insert and Visual modes, <code>:w</code> and <code>:%s</code>.</td><td></td></tr>
+      <tr><td>Fonts</td><td>For text, a book face such as Iowan Old Style, EB Garamond or Computer Modern. For code, SF Mono, JetBrains Mono (it comes with mdv) or any monospaced font on your Mac.</td><td></td></tr>
     </tbody>
   </table>
-  <p class="limits">mdv only reads: it never changes the files it shows.</p>
+  <p class="limits">Editing doesn't save by itself yet: an edit lives in its tab until you press <kbd>⌘S</kbd>. A file over 8 MB, one whose lines don't all end alike, or one read from GitHub opens to be read only.</p>
 </section>
 
 <section class="frame dialog" id="download" aria-labelledby="download-title">
   <span class="title">Download</span>
   <div class="download-head">
     <div>
-      <h2 id="download-title">mdv 0.2</h2>
+      <h2 id="download-title">mdv 0.3</h2>
       <p class="meta">macOS 15 or later · Apple silicon · 8.4 MB zip</p>
     </div>
     <a class="button" href="https://github.com/iviv/slopviewer.xyz/releases/latest/download/mdv.zip">Download</a>
@@ -147,7 +180,7 @@
     <img src="img/slopbook-icon.png" width="96" height="96" alt="The Slopbook icon">
     <div>
       <h2 id="slopbook-title">Slopbook</h2>
-      <p>A Markdown notes app for iPad and iPhone. mdv only reads, but here you can write too. Tables, code blocks and Mermaid diagrams are drawn on the page, and the diagrams look the same as in mdv.</p>
+      <p>A Markdown notes app for iPad and iPhone, to read and write your notes away from the Mac. Tables, code blocks and Mermaid diagrams are drawn on the page, and the diagrams look the same as in mdv.</p>
       <p>Notes are plain <code>.md</code> files on the device. If you connect a GitHub repository, Slopbook keeps them in sync with it. When a note was changed in both places, you get both versions.</p>
     </div>
   </div>
@@ -235,7 +268,7 @@
     <img src="img/commander-icon.png" width="96" height="96" alt="The Slop Commander icon: two panels of file names">
     <div>
       <h2 id="sibling-title">Slop Commander</h2>
-      <p>A two-panel file manager in the spirit of Norton Commander and FAR, made alongside mdv. Browse there, read here:</p>
+      <p>A two-panel file manager in the spirit of Norton Commander and FAR, made alongside mdv. Browse there, read and edit here:</p>
       <ul>
         <li>Its quick view and F3 preview draw your Markdown with mdv's Quick Look extension, math and diagrams included.</li>
         <li><kbd>⌥F3</kbd> or Open with mdv sends the file under the cursor to mdv, or a folder to mdv's files sidebar.</li>
@@ -255,12 +288,12 @@
 
 <nav class="keybar" aria-label="Sections">
   <a href="#top"><span class="n">1</span><span class="l">Top</span></a>
-  <a href="#tour"><span class="n">2</span><span class="l">Shots</span></a>
-  <a href="#features"><span class="n">3</span><span class="l">More</span></a>
-  <a href="#download"><span class="n">4</span><span class="l">Download</span></a>
-  <a href="https://slopcommander.xyz/"><span class="n">5</span><span class="l">Commander</span></a>
-  <a href="#slopbook"><span class="n">6</span><span class="l">Slopbook</span></a>
-  <span class="cell" aria-hidden="true"><span class="n">7</span></span>
+  <a href="#edit"><span class="n">2</span><span class="l">Edit</span></a>
+  <a href="#tour"><span class="n">3</span><span class="l">Shots</span></a>
+  <a href="#features"><span class="n">4</span><span class="l">More</span></a>
+  <a href="#download"><span class="n">5</span><span class="l">Download</span></a>
+  <a href="https://slopcommander.xyz/"><span class="n">6</span><span class="l">Commander</span></a>
+  <a href="#slopbook"><span class="n">7</span><span class="l">Slopbook</span></a>
   <span class="cell" aria-hidden="true"><span class="n">8</span></span>
   <span class="cell" aria-hidden="true"><span class="n">9</span></span>
   <a href="https://github.com/iviv/slopviewer.xyz/releases"><span class="n">10</span><span class="l">Releases</span></a>

@@ -1,6 +1,6 @@
 # slopviewer.xyz
 
-The site of Slop Viewer (mdv), a file viewer for macOS that started with Markdown, served by GitHub
+The site of Slop Viewer (mdv), a Mac app that reads and edits files, Markdown first, served by GitHub
 Pages from `main`. The app's builds are attached to this repository's releases as `mdv.zip`; the
 page's Download button points at the latest one.
 
