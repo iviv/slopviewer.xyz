@@ -158,20 +158,18 @@
   <div class="download-head">
     <div>
       <h2 id="download-title">mdv 0.3</h2>
-      <p class="meta">macOS 15 or later · Apple silicon · 16.8 MB zip</p>
+      <p class="meta">Requires macOS 15 or later and Apple silicon · 16.8 MB</p>
     </div>
     <a class="button" href="https://github.com/iviv/slopviewer.xyz/releases/latest/download/mdv.zip">Download</a>
   </div>
   <ol>
-    <li>Unzip it and move <strong>mdv</strong> to Applications.</li>
-    <li>It's signed ad hoc, not notarized by Apple, so macOS stops the first launch. Clear the download flag:
-      <pre><code>xattr -dr com.apple.quarantine /Applications/mdv.app</code></pre>
-      or open it once, then choose Open Anyway in System Settings › Privacy &amp; Security.</li>
-    <li>For the <code>mdv</code> command, link it from a folder on your PATH:
+    <li>Unzip the download and move <strong>mdv</strong> to Applications.</li>
+    <li>Open it. Apple hasn't notarized mdv, so macOS blocks the first launch. To allow it, go to System Settings › Privacy &amp; Security and click <strong>Open Anyway</strong>. For help, see <a href="https://support.apple.com/en-us/102445">Apple's instructions</a>.</li>
+    <li>Finder's previews come from an extension inside mdv. If Space doesn't show them, turn mdv on under Quick Look in System Settings › General › Login Items &amp; Extensions.</li>
+    <li>Optional: to run <code>mdv</code> from a terminal, link it into a folder on your PATH:
       <pre><code>ln -s /Applications/mdv.app/Contents/Helpers/mdv ~/.local/bin/mdv</code></pre></li>
-    <li>Finder's previews come from an extension inside the app. If Space doesn't show them, turn mdv on under Quick Look in System Settings › General › Login Items &amp; Extensions.</li>
   </ol>
-  <p class="note">Every release: <a href="https://github.com/iviv/slopviewer.xyz/releases">github.com/iviv/slopviewer.xyz/releases</a></p>
+  <p class="note"><a href="https://github.com/iviv/slopviewer.xyz/releases">Release notes and older versions</a></p>
 </section>
 
 <section class="frame slopbook" id="slopbook" aria-labelledby="slopbook-title">
