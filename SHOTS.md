@@ -1,13 +1,15 @@
 # The pictures of mdv in img/
 
-What each picture of mdv shows, for its alt text. All of them are 1600 × 1003, taken on 20 December 2026 from mdv 0.3 with mdv's own scripted runs, never a screen capture. The files are made up: a folder `~/Documents/harbour-notes` about **tidepool**, a small tool that predicts the tides at Sample Harbour. Text is at 100%, and the window is 1180 points wide.
+What each picture of mdv shows, for its alt text. All of them are 1600 × 1003, taken on 21 December 2026 from mdv after 0.3 (main at 324068b, Phase 281) with mdv's own scripted runs, never a screen capture. The files are made up: a folder `~/Documents/harbour-notes` about **tidepool**, a small tool that predicts the tides at Sample Harbour. Text is at 100%, and the window is 1180 points wide.
+
+In every picture the window is drawn inactive (gray traffic lights) and the middle of the title bar is empty: Reading Settings, the sidebar button, Back and Forward sit in one row, at the sidebar's right end when it shows and after the traffic lights when it doesn't; focus mode and Always on Top are at the right. Tabs have no page icons and no × (it shows only under the pointer). harbour-notes isn't a git repository, so no tab shows M or U.
 
 ## edit.png: editing, with Preview Beside
 
 - **Theme:** Catppuccin, light. Vim keys off: the plain Mac editor.
 - **File:** `harbour-notes/north-pier.md`, "The north pier", in edit mode with View ▸ Preview Beside.
 - **Sidebar:** the Files tab showing harbour-notes: the folders certs, images and k8s, then alerts, history, meeting-2026-11-20, north-pier (selected, with a blue dot because it isn't saved), README, station-log and tide-tables.
-- **Tab:** "north-pier | Page", with a dot in place of its × for the unsaved edits.
+- **Tab:** "north-pier | Page", the only tab, with a blue dot at its end for the unsaved edits. Back and Forward are dimmed.
 - **Bar under the tabs:** `~/Documents/harbour-notes › north-pier.md › The north pier`, then **● Edited**, Page and Source (Source chosen), Wrap, **Edit** (on), and **Ln 15, Col 35 · UTF-8 · LF**.
 - **Left, the Markdown:** lines 1 to 30 with their numbers, headings and code in color, long lines wrapped. Three changed lines have a blue bar beside them: line 3, where "January" became "February"; line 15, a new line in the Mermaid flowchart, `alerts --> board[Notice board]`, with the caret at its end, the line lit and the brackets around "Notice board" marked as a pair; and line 25, a new table row, `| Salinity | 1 hour | 1 year |`.
 - **Right, the page:** "Live · unsaved" in its corner. The heading, the paragraph saying February, "Where readings go" with a top-to-bottom flowchart whose lines each have their own color: North pier gauge and South pier gauge into Check each reading, "good" to Fit waves and "drifted" to Harbour office, Fit waves to Tide table and Flood alerts, and Flood alerts to the new Notice board. Below it "What it measures", a table with rules above and under its header (Reading, Every, Kept for), its rows Water level (10 min, 5 years) and Wave height (1 min, 1 year), the rest cut off by the picture's edge.
@@ -29,36 +31,36 @@ What each picture of mdv shows, for its alt text. All of them are 1600 × 1003, 
 - **Bar under the tabs:** `~/Documents/harbour-notes › history.md › A short history of the harbour`, Page and Source (Page chosen), Edit, "179 words · 1 min".
 - **The page:** set as print is, in EB Garamond with old-style figures (1784): lines even on both sides, the second paragraph begun with an indent instead of a space, and a raised footnote number after "the one the tide gauge stands on today." A Book-style table, with a rule above it, one under its header and one below it and no lines between rows: Year, Date, Height and Cause for 1824 (3 February, 5.62 m, storm surge), 1897 (29 November, 5.48 m, spring tide and gale), 1953 (31 January, 5.91 m, surge and high water) and 2013 (5 December, 5.74 m, winter storm), the heights lined up on the right. Then "The surge of 1953 is still the highest: water stood in the fish market for a day.", a centered ⁂ where the Markdown has `---`, "The board by the steps is still painted each spring.", and under a short rule the footnote, small: "1. The timber quay's posts can still be seen at the lowest spring tides, a little north of the lifeboat slip." with its ↩ back link.
 
-## markdown.png (retaken)
+## markdown.png
 
 - **Theme:** GitHub, light, 80 characters to a line (View ▸ Line Width).
-- **Files:** `README.md` in front, then the tabs tide-tables and alerts.
+- **Files:** `README.md` in front, then the tabs tide-tables and alerts. Back is lit, Forward dimmed.
 - **Sidebar:** Pinned (2): k8s and field-logs; the path bar Documents › harbour-notes; the folders certs, images and k8s, then alerts, history, meeting-2026-11-20, north-pier, README (selected), station-log and tide-tables.
 - **Bar under the tabs:** `~/Documents/harbour-notes › README.md › Harbour notes`, Page and Source (Page chosen), Edit, "141 words · 1 min".
 - **The page:** Harbour notes, the paragraph about tidepool, "How a prediction is made" with the formula for the water level, a left-to-right flowchart with colored lines (Tide gauge and Wave buoy into Clean, Fit waves and Enough? inside tidepool, "no" back to Tide gauge, "yes" to Predict, then Tide table and Flood alerts), and "Constituents at Sample Harbour", a grid table of M2, S2, K1 and O1 with what pulls, period and amplitude.
 
-## diagrams.png (retaken)
+## diagrams.png
 
 - **Theme:** Everforest, dark; diagram lines at right angles, colored.
-- **Files:** `alerts.md` in front, README in the other tab; the sidebar as in markdown.png, alerts selected.
+- **Files:** `alerts.md` in front, README in the tab before it (Back lit); the sidebar as in markdown.png, alerts selected.
 - **Bar under the tabs:** `~/Documents/harbour-notes › alerts.md › How an alert goes out`, Page and Source, Edit, "36 words · 1 min".
 - **The page:** "How an alert goes out", one line of text, and a top-to-bottom flowchart in three boxes: On the pier (Tide gauge, Wave buoy, Barometer), tidepool (Check each new reading, Tide model, Over the limit?) and Harbour office (Notice board, Duty officer, Flood siren), its lines and their labels (level, waves, pressure, read again, good, forecast, no, yes, storm, false alarm) each in its own color.
 
-## code.png (retaken)
+## code.png
 
 - **Theme:** Tokyo Night, dark.
 - **File:** `harbour-notes/k8s/tide-api.yaml`, lines 1 to 35, in color with line numbers.
 - **Sidebar:** the Outline tab: Deployment tide-api (lit) with metadata, labels, spec, selector, matchLabels, template, containers, name: api, ports, resources, readinessProbe; Service tide-api with port: 80; ConfigMap tide-api-stations with metadata and data.
 - **Bar under the tabs:** `~/Documents/harbour-notes/k8s › tide-api.yaml › Deployment tide-api`, Edit, "46 lines".
 
-## certificates.png (retaken)
+## certificates.png
 
 - **Theme:** Book, light (Layout: Book comes with it), 100 characters to a line. No sidebar.
 - **File:** `harbour-notes/certs/tides.example.test.pem`.
 - **Bar under the tabs:** `~/Documents/harbour-notes/certs › tides.example.test.pem › Certificate chain`, Details and Source (Details chosen), Edit, "1,814 words · 8 min".
-- **The page:** "Certificate chain", "3 certificates" and a line on the order a web server sends them; three boxes left to right joined by "signs": Root CA (Sample Harbour Root CA, this file, 3rd, RSA 2048, until 25 Nov 2036), Intermediate CA (Sample Harbour Issuing CA, 2nd, RSA 2048, until 27 Nov 2031) and Server certificate (tides.example.test, 1st, EC P-256, until 31 Dec 2027); the chain as links; "✕ Not trusted by this Mac: Sample Harbour Root CA isn't one of its roots. Each signature fits the key above it." with why; "✓ Fit for a website" with what macOS asks of one; and the start of the server certificate's section, "tides.example.test", "Server certificate · EC P-256 · 376 days left".
+- **The page:** "Certificate chain", "3 certificates" and a line on the order a web server sends them; three boxes left to right joined by "signs": Root CA (Sample Harbour Root CA, this file, 3rd, RSA 2048, until 25 Nov 2036), Intermediate CA (Sample Harbour Issuing CA, 2nd, RSA 2048, until 27 Nov 2031) and Server certificate (tides.example.test, 1st, EC P-256, until 31 Dec 2027); the chain as links; "✕ Not trusted by this Mac: Sample Harbour Root CA isn't one of its roots. Each signature fits the key above it." with why; "✓ Fit for a website" with what macOS asks of one; and the start of the server certificate's section, "tides.example.test", "Server certificate · EC P-256 · 375 days left".
 
-## bytes.png (retaken)
+## bytes.png
 
 - **Theme:** Dracula, dark.
 - **File:** `harbour-notes/harbour-morning.png`, shown as bytes: offsets, sixteen bytes to a row in color, and their characters.
