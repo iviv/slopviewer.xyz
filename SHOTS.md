@@ -1,6 +1,6 @@
 # The pictures of mdv in img/
 
-What each picture of mdv shows, for its alt text. All of them are 1600 × 1003, taken on 21 December 2026 from mdv after 0.3 (main at 324068b, Phase 281) with mdv's own scripted runs, never a screen capture. The files are made up: a folder `~/Documents/harbour-notes` about **tidepool**, a small tool that predicts the tides at Sample Harbour. Text is at 100%, and the window is 1180 points wide.
+What each picture of mdv shows, for its alt text. All of them are 1600 × 1003, taken on 21 December 2026 from mdv after 0.3 (main at 324068b, Phase 281) with mdv's own scripted runs, never a screen capture. Taken again on 22 December from main at 4015ef2 (Phase 287), all 16 came out the same but for the days left in `certificates.png`. The files are made up: a folder `~/Documents/harbour-notes` about **tidepool**, a small tool that predicts the tides at Sample Harbour. Text is at 100%, and the window is 1180 points wide.
 
 In every picture the window is drawn inactive (gray traffic lights) and the middle of the title bar is empty: Reading Settings, the sidebar button, Back and Forward sit in one row, at the sidebar's right end when it shows and after the traffic lights when it doesn't; focus mode and Always on Top are at the right. Tabs have no page icons and no × (it shows only under the pointer). harbour-notes isn't a git repository, so no tab shows M or U.
 
@@ -60,7 +60,7 @@ Each picture has a twin in the same theme's other variant, for the page in the o
 - **Theme:** Book, light (Layout: Book comes with it), 100 characters to a line. No sidebar.
 - **File:** `harbour-notes/certs/tides.example.test.pem`.
 - **Bar under the tabs:** `~/Documents/harbour-notes/certs › tides.example.test.pem › Certificate chain`, Details and Source (Details chosen), Edit, "1,814 words · 8 min".
-- **The page:** "Certificate chain", "3 certificates" and a line on the order a web server sends them; three boxes left to right joined by "signs": Root CA (Sample Harbour Root CA, this file, 3rd, RSA 2048, until 25 Nov 2036), Intermediate CA (Sample Harbour Issuing CA, 2nd, RSA 2048, until 27 Nov 2031) and Server certificate (tides.example.test, 1st, EC P-256, until 31 Dec 2027); the chain as links; "✕ Not trusted by this Mac: Sample Harbour Root CA isn't one of its roots. Each signature fits the key above it." with why; "✓ Fit for a website" with what macOS asks of one; and the start of the server certificate's section, "tides.example.test", "Server certificate · EC P-256 · 375 days left".
+- **The page:** "Certificate chain", "3 certificates" and a line on the order a web server sends them; three boxes left to right joined by "signs": Root CA (Sample Harbour Root CA, this file, 3rd, RSA 2048, until 25 Nov 2036), Intermediate CA (Sample Harbour Issuing CA, 2nd, RSA 2048, until 27 Nov 2031) and Server certificate (tides.example.test, 1st, EC P-256, until 31 Dec 2027); the chain as links; "✕ Not trusted by this Mac: Sample Harbour Root CA isn't one of its roots. Each signature fits the key above it." with why; "✓ Fit for a website" with what macOS asks of one; and the start of the server certificate's section, "tides.example.test", "Server certificate · EC P-256 · 374 days left".
 
 ## bytes.png
 
