@@ -12,3 +12,5 @@ page's Download button points at the latest one.
   iPhone's three with the k3s course and the Kubernetes guide.
 - `fonts/`: JetBrains Mono (SIL Open Font License, `fonts/JetBrainsMono-OFL.txt`).
 - `theme.js`: the dark / system / light switch in the menu bar, the same copy on all three sites.
+- Each screenshot is there twice, for the page in light and in dark: `<name>.png` and its other theme, `<name>-light.png` or
+  `<name>-dark.png`.

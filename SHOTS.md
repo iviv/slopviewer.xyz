@@ -4,6 +4,8 @@ What each picture of mdv shows, for its alt text. All of them are 1600 × 1003, 
 
 In every picture the window is drawn inactive (gray traffic lights) and the middle of the title bar is empty: Reading Settings, the sidebar button, Back and Forward sit in one row, at the sidebar's right end when it shows and after the traffic lights when it doesn't; focus mode and Always on Top are at the right. Tabs have no page icons and no × (it shows only under the pointer). harbour-notes isn't a git repository, so no tab shows M or U.
 
+Each picture has a twin in the same theme's other variant, for the page in the other theme: `edit-dark.png`, `book-dark.png`, `markdown-dark.png`, `certificates-dark.png`, `vim-light.png`, `diagrams-light.png`, `code-light.png` and `bytes-light.png`. Only the theme differs.
+
 ## edit.png: editing, with Preview Beside
 
 - **Theme:** Catppuccin, light. Vim keys off: the plain Mac editor.

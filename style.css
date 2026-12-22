@@ -184,6 +184,15 @@ figure { margin: 0; }
   border-radius: 10px;
   box-shadow: 0 20px 50px -18px var(--shadow);
 }
+/* A screenshot in each theme: the page shows the one that matches. The hidden one isn't fetched,
+   because it's lazy. */
+.shot .in-dark { display: none; }
+:root[data-theme="dark"] .shot .in-dark { display: block; }
+:root[data-theme="dark"] .shot .in-light { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .shot .in-dark { display: block; }
+  :root:not([data-theme="light"]) .shot .in-light { display: none; }
+}
 /* A caption: the heading on the left, its text in two columns, the keys under the text. */
 .caption {
   display: grid;
