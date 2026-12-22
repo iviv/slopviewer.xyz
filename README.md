@@ -11,3 +11,4 @@ page's Download button points at the latest one.
   `slopbook-*.png` ones are from the iOS Simulator: the iPad's five with made-up harbour notes, the
   iPhone's three with the k3s course and the Kubernetes guide.
 - `fonts/`: JetBrains Mono (SIL Open Font License, `fonts/JetBrainsMono-OFL.txt`).
+- `theme.js`: the dark / system / light switch in the menu bar, the same copy on all three sites.
